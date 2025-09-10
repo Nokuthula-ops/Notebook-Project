@@ -18,3 +18,7 @@ The goal is to demonstrate how datasets can unintentionally lead to unfair model
 3. To run locally:  
    ```bash
    pip install pandas numpy matplotlib seaborn scikit-learn
+
+
+
+Author: Nokuthula Ngcongo
